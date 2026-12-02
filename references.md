@@ -41,6 +41,7 @@ All first-principles arguments in this repository are grounded in peer-reviewed 
 - **Öhman, A., & Mineka, S. (2001).** *Fears, phobias, and preparedness: Toward an evolved module of fear and fear learning.* Psychological Review, 108(3), 483–522.
 - **Feinstein, J. S., et al. (2013).** *Fear and panic in humans with bilateral amygdala damage.* Nature Neuroscience, 16, 270–272.
 - **Weiskrantz, L. (1986).** *Blindsight: A Case Study and Implications.* Oxford University Press.
+- **Casali, A. G., Gosseries, O., Rosanova, M., et al. (2013).** *A theoretically based index of consciousness independent of sensory processing and behavior (PCI).* Science Translational Medicine, 5(198), 198ra105.
 - **Taiz, L., et al. (2019).** *Plants Neither Possess nor Require Consciousness.* Trends in Plant Science, 24(8), 677–687.
 
 ## 4. Key Critiques & Counter-Traditions

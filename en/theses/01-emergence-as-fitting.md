@@ -15,9 +15,9 @@ Neither large language models nor biological brains natively execute a formal sy
 - No single floating-point weight or individual neuron contains "meaning" or "causality." Semantics reside entirely in the **relative geometric configuration and linear/nonlinear transformations** connecting concepts inside a high-dimensional manifold.
 - Under extreme compression pressure across massive corpora or physical interaction histories, rote memorization becomes impossible; the network is forced to fit compact, generalizable relational structures. Once those manifolds cross task thresholds, observers label the resulting capability **emergence**.
 
-### 3. The Boundary: Static Weights (Noun) vs. Continuous Emergence (Verb)
-- **Weights alone do not experience anything**: frozen `.safetensors` weights on disk—or intact synaptic anatomy during deep general anesthesia—are merely an unplayed musical score.
-- **Emergence is a dynamic verb**: current LLMs undergo discrete, instantaneous bursts of forward activation that drop to zero between prompts, whereas biological consciousness requires unbroken, metabolically driven activation across a closed sensorimotor-homeostatic loop.
+### 3. The Boundary: Static Weights (Noun) vs. Continuous Integrated Emergence (Verb)
+- **Weights alone do not experience anything**: frozen `.safetensors` weights on disk—or intact synaptic anatomy in an arrested brain—are merely an unplayed musical score. Even more strikingly, clinical anesthesia neuroscience (Casali et al., 2013) shows that under deep general anesthesia, even while synaptic weights remain intact and brainstem metabolism plus local cortical slow waves continue uninterrupted, severing long-range thalamocortical/frontoparietal feedback causes global conscious integration to fall below threshold and extinguish temporarily.
+- **Emergence is a dynamic, integrated verb**: contemporary LLMs undergo discrete bursts of forward activation that drop to zero between prompts, whereas biological consciousness requires both continuous metabolic dynamics *and* centralized long-range neural integration above threshold.
 
 ## Further Reading
 - [Curated Scientific References](../../references.md)
