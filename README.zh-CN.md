@@ -54,18 +54,6 @@ flowchart TD
 
 ---
 
-## 深度配套长文（`zh/essays/` ↔ `en/essays/`）
-
-与已完结发布的第一性原理科普视频逐期同步公开。
-
-| 期次 | 简体中文 | English | 状态 |
-| :---: | :--- | :--- | :---: |
-| **01** | [大模型到底怎么“读懂”一句话？](zh/essays/001-how-llm-reads.md) | [How Does an LLM Actually "Read" a Sentence?](en/essays/001-how-llm-reads.md) | 已发布 |
-| **02** | [为什么 AI 总爱“一本正经胡说八道”？](zh/essays/002-why-ai-hallucinates.md) | [Why Does AI Confidently Hallucinate?](en/essays/002-why-ai-hallucinates.md) | 已发布 |
-| **03** | [几千亿个参数是怎么“拧”准的？](zh/essays/003-how-parameters-train.md) | [How Are Hundreds of Billions of Parameters Tuned?](en/essays/003-how-parameters-train.md) | 已发布 |
-
----
-
 ## 参考文献与交流
 
 - 全系列引用的信息论、深度学习、演化动力学、神经科学与热力学原始论文见 [references.md](references.md)。

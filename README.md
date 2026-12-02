@@ -54,18 +54,6 @@ Concise, self-contained theoretical cards — one core first-principles argument
 
 ---
 
-## Companion Essays (`en/essays/` ↔ `zh/essays/`)
-
-Full-length readable essays corresponding to published episodes of the first-principles video series.
-
-| Ep | English | 简体中文 | Status |
-| :---: | :--- | :--- | :---: |
-| **01** | [How Does an LLM Actually "Read" a Sentence?](en/essays/001-how-llm-reads.md) | [大模型到底怎么“读懂”一句话？](zh/essays/001-how-llm-reads.md) | Published |
-| **02** | [Why Does AI Confidently Hallucinate?](en/essays/002-why-ai-hallucinates.md) | [为什么 AI 总爱“一本正经胡说八道”？](zh/essays/002-why-ai-hallucinates.md) | Published |
-| **03** | [How Are Hundreds of Billions of Parameters Tuned?](en/essays/003-how-parameters-train.md) | [几千亿个参数是怎么“拧”准的？](zh/essays/003-how-parameters-train.md) | Published |
-
----
-
 ## Repository Structure
 
 ```text
@@ -75,11 +63,9 @@ ai-first-principles/
 ├── references.md          # Curated academic bibliography
 ├── LICENSE                # CC BY-NC-SA 4.0
 ├── en/
-│   ├── theses/            # Core first-principles thesis cards (English)
-│   └── essays/            # Full-length companion essays (English)
+│   └── theses/            # Original first-principles thesis cards (English)
 ├── zh/
-│   ├── theses/            # 核心第一性原理命题卡（简体中文）
-│   └── essays/            # 深度配套长文（简体中文）
+│   └── theses/            # 原创第一性原理命题卡（简体中文）
 └── notes/                 # Timestamped raw thought sparks & work-in-progress
 ```
 
