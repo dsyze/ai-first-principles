@@ -5,6 +5,12 @@
 ## Core Claim
 Every human genome is an open-weight biological foundation model pretrained on Earth's planetary compute cluster over four billion years of natural selection. The most powerful trajectory of modern medicine is not hubristically rewriting the kernel from scratch, but preserving the vast majority of that evolutionary homeostasis while applying surgical **weight patches, LoRA adapters, and targeted prompts**.
 
+> **Level Clarification (Avoiding a Common Misreading)**: Comparing DNA to AI "weights" aligns **the output artifact of the training process** (`AI: training → weights` corresponds to `Evolution: natural selection → DNA`). It does **not** equate the genome with adult cortical synaptic weights (human brains contain ~$10^{14}$ synapses, far exceeding genomic information capacity—known in neuroscience as the *genomic bottleneck*).
+
+### Why Genomic Intervention Must Remain Surgical (The Double Black Box)
+- For AI models, engineers possess not only the final weights but also the complete codebase, training corpora, and training logs—yet mechanistic interpretability of neural weights remains profoundly limited.
+- For life, we possess only the final artifact (DNA), while four billion years of intermediate "training logs" are permanently erased. Because deeply coupled nonlinear effects cannot be safely predicted from scratch, freezing the core base and applying surgical local patches is the principled engineering path.
+
 ## Four-Layer Structural Symmetry
 
 | LLM Engineering Paradigm | Modern Biomedical Counterpart | Underlying Principle |

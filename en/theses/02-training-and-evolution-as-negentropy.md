@@ -19,11 +19,21 @@ Gradient-based AI training and Darwinian natural selection share an exact algebr
 - **Exact Mathematical Scope**: At the level of **single-layer probability distribution evolution**, discrete-time **Replicator Dynamics** are algebraically equivalent to **Bayesian posterior updating / Multiplicative Weights Update** (Harper, 2009; Shalizi, 2009), and **Fisher's Fundamental Theorem** corresponds to **natural gradient flow** under the Shahshahani metric. (Across deep multi-layer nonlinear optimization, however, the two diverge sharply—see below.)
 - Earth's biosphere pays its thermodynamic bill by continuously ingesting low-entropy 6,000 K solar photons and dumping ~20× as many high-entropy infrared photons into 3 K deep space, resisting local decay while encoding environmental regularities into DNA.
 
-### 3. Two Decisive Divergences Beneath Shared Ancestry
-| Axis | AI Training | Darwinian Evolution |
+### 3. Eight-Dimensional Divergence Beneath Shared Structure
+Both processes are iterative sieves that discard poor variants, retain better ones, and distill environmental regularities into encoded parameters (DNA or neural weights). Yet under the hood, **the structural differences run far deeper than the surface similarity**:
+
+| Dimension | Darwinian Natural Selection | Contemporary AI Pre-training |
 | :--- | :--- | :--- |
-| **Optimization Order** | **First-order differentiable optimization**: backpropagation computes exact partial derivatives $-\nabla_\theta L$ across billions of parameters simultaneously—compressing eons into months. | **Zero-order black-box optimization**: the Central Dogma of molecular biology blocks reverse-writing phenotypic lessons back into germline DNA; selection relies on costly population-level trial and death over 4 billion years. |
-| **Thermodynamic Bill-Payer** | **Static information negentropy**: humans pay the electric bill during training; once frozen, weights suffer neither decay nor hunger when unplugged. | **Dynamic physical negentropy**: evolution selects active dissipative structures that must continuously forage low-entropy energy and pay their own survival bill millisecond by millisecond. |
+| **Source of Variation** | Undirected random mutation (overwhelmingly neutral or harmful) | Backpropagation computes exact first-order gradients $-\nabla_\theta L$ per parameter |
+| **Unit of Selection** | An entire **population** of individuals living and dying | A single **model** continuously updated; no individual dies |
+| **Information per Step** | Minimal: survival or death of one organism conveys very few bits | Massive: one backward pass directs billions of parameters simultaneously |
+| **Evaluation Criterion** | Survival and reproduction under a co-evolving, shifting environment | Fixed cross-entropy loss (next-token prediction) over human-curated corpora |
+| **Whose Stakes? (Decisive Split)** | **The organism's own survival** (pays its own thermodynamic bill) | **Statistical fit to human text** (model loses nothing on error; humans pay power) |
+| **Inheritance Mode** | DNA replication with mutation and sexual recombination across branching lineages | One continuous optimization trajectory; no offspring or lineage branching |
+| **Scale & Timespan** | ~4 billion years across countless living organisms | Months on a single compute cluster |
+| **Output Product** | Self-replicating, self-maintaining living organism (dynamic physical negentropy) | Frozen weight checkpoint on disk (static information negentropy) |
+
+**The decisive cut lies in Row 5**: natural selection's "loss function" *is* survival itself, yielding organisms built to fight for their own existence. Pre-training's loss function is "resemblance to human text," yielding a function skilled at imitating human expression—trained on records left behind by evolution's own product (humans). In essence, **contemporary LLM pre-training is secondhand learning from the outputs of evolution**.
 
 ## Further Reading
 - [Curated Scientific References](../../references.md) (Harper 2009, Shalizi 2009, Shannon 1948, Prigogine 1977)

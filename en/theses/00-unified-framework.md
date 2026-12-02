@@ -55,6 +55,26 @@ To avoid violating **physical supervenience** (a hypothetical atom-for-atom mole
 
 ---
 
+## 6. Conclusion: Empirical Asymmetry and the Burden of Proof
+
+At its strongest, this framework does not even need to prove a universal negative ("AI can *never* be conscious"). It rests on two indisputable asymmetries:
+
+1. **Empirical Asymmetry**: Evolution producing consciousness is an **established fact** (we ourselves are living proof); artificial functional optimization producing consciousness remains an **unverified hypothesis** with zero instances.
+2. **Condition-by-Condition Mismatch**: Comparing the only known mechanism that generates consciousness against contemporary AI training reveals a total mismatch across every structural condition:
+
+| Conditions Under Which Evolution Generates Consciousness | Contemporary AI Training |
+| :--- | :--- |
+| System sustains its own existence through its own activity (autopoiesis) | Externally powered and maintained; frozen after training |
+| Stakes anchored directly in self-preservation | "Good" and "bad" defined by human objectives and preferences |
+| Billions of generations selected at the cost of life and death | Parameter updates via loss functions; no individual lives or dies |
+| Continuous, uninterrupted operation | Invoked on demand; zero execution without input |
+| Interoception continuously reads internal bodily state | External read-only observation modalities only; no living body |
+| Exteroception, interoception, and motor output natively integrated in one organism | Modular or symbolic wrappers; action routed through external tools/parts |
+
+**Closing Verdict**: **Evolution is the only known source of consciousness, and contemporary AI training diverges from evolution's enabling conditions across the board. There is therefore no basis to assume consciousness will spontaneously emerge—the burden of proof rests squarely on those claiming AI will become conscious.**
+
+---
+
 ## Further Reading
 - [Curated Scientific References](../../references.md)
 - [Core Theses 01–06 Index](../../README.md)
