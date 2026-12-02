@@ -3,7 +3,7 @@
 # Thesis 03: DNA Is Earth's 4-Billion-Year Pretrained Base Model; Modern Medicine Applies LoRA Patches
 
 ## Core Claim
-Every human genome is an open-weight biological foundation model pretrained on Earth's planetary compute cluster over four billion years of natural selection. The most powerful trajectory of modern medicine is not hubristically rewriting the kernel from scratch, but preserving 99.99% of that evolutionary homeostasis while applying surgical **weight patches, LoRA adapters, and targeted prompts**.
+Every human genome is an open-weight biological foundation model pretrained on Earth's planetary compute cluster over four billion years of natural selection. The most powerful trajectory of modern medicine is not hubristically rewriting the kernel from scratch, but preserving the vast majority of that evolutionary homeostasis while applying surgical **weight patches, LoRA adapters, and targeted prompts**.
 
 ## Four-Layer Structural Symmetry
 
@@ -15,7 +15,7 @@ Every human genome is an open-weight biological foundation model pretrained on E
 | **Prompt Engineering** | **Resistance Training, Precision Nutrition, Circadian Light** | Modifies zero lines of DNA source code; feeds physical tension, metabolites, and light cues to activate pre-trained anabolic, mitochondrial, and autophagy pathways. |
 
 ## Why Do We Still Age and Fall Ill?
-**Objective Misalignment.** Natural selection's loss function ruthlessly optimizes reproductive survival up to ~35 years of age; post-reproductive selection pressure plunges toward zero. Telomere attrition, vascular calcification, neurodegeneration, and immune escape are legacy out-of-distribution bugs outside evolution's training objective.
+**Objective Misalignment.** Natural selection prioritizes survival and reproduction; as established by classic evolutionary theories of senescence (Medawar's mutation accumulation, 1952; Williams' antagonistic pleiotropy, 1957; Hamilton, 1966), **the force of natural selection declines gradually with post-reproductive age**. Telomere attrition, vascular calcification, neurodegeneration, and immune escape accumulate inside this evolutionary *selection shadow*.
 
 ## Further Reading
 - [Curated Scientific References](../../references.md) (Hu et al. 2022)

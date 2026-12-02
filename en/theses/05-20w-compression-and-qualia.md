@@ -15,14 +15,14 @@ Operating under a severe thermodynamic energy ceiling (~**20 watts**), biologica
 ### 2. Qualia as Desktop Icons
 - Echoing the **Interface Theory of Perception** (Hoffman et al., 2015) and **Attention Schema Theory** (Graziano, 2013):
   - Millions of thermal collisions + tissue damage kinetics → compressed into one urgent scalar icon: **"Burn / Pain!"**
-  - Infinite-dimensional 380–750 nm electromagnetic spectra → compressed into 3-cone color tags: **"Red / Green / Blue."**
+  - Infinite-dimensional 380–750 nm electromagnetic spectra → sampled by **S/M/L (short-, medium-, and long-wavelength) cone photoreceptors and transformed through opponent-color neural channels** into compact color perception;
   - Carbohydrate chemistry + ATP yield → compressed into a drive toggle: **"Sweet!"**
   - Whole-body interoception, memory, and threat selection → compressed into a narrow-bandwidth global workspace: **"Conscious Self."**
 - Just as a blue trash-can icon hides millions of hexadecimal disk addresses so a user can delete a file in 100 ms, biological qualia sacrifice raw physical precision for minimal-energy survival speed.
 
-### 3. The Opposite Silicon Regime: Memory-Abundant Numerical Native
-- Megawatt AI clusters face no 20 W cranial bottleneck. Backed by terabytes of HBM and wide parallel FP16/FP8 tensor cores, an AI naturally thrives on high-precision symbolic and numerical representations (`T = 373.15 K, damage_rate = 0.87`).
-- Compressing accurate numerical vectors into vague, low-dimensional "pain icons" would yield no metabolic advantage—only needless information loss.
+### 3. The Opposite Silicon Regime: Relative to a 20 W Brain, AI Thrives on Raw Numbers
+- **Reference Frame**: Relative to the entire internet corpus, LLM weights remain lossy compression; however, **relative to a 20 W biological brain's tight synaptic and working-memory bandwidth**, megawatt AI clusters wield terabytes of HBM, wide parallel FP16/FP8 tensor cores, and vast lossless context windows.
+- Backed by abundant numerical precision, an AI naturally thrives on explicit symbolic and floating-point representations (`T = 373.15 K, damage_rate = 0.87`). Compressing accurate numerical vectors into vague, low-dimensional "pain icons" would yield no metabolic advantage—only needless information loss.
 
 ### 4. Guardrail Against Over-Simplification (Why Calculators Aren't Conscious)
 - Low power alone never yields consciousness (a pocket calculator runs on milliwatts yet has no survival loop).

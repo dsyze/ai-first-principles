@@ -45,12 +45,13 @@ flowchart TD
 
 | 编号 | 简体中文 | English | 核心洞见 |
 | :---: | :--- | :--- | :--- |
-| **01** | [涌现就是关系，关系就是拟合](zh/theses/01-emergence-as-fitting.md) | [Emergence Is Relationship; Relationship Is Fitting](en/theses/01-emergence-as-fitting.md) | AI 与人脑底层都没有形式符号逻辑推理；智能诞生于高维空间中的关系拟合与涌现。 |
-| **02** | [AI 训练与达尔文进化论同源：都是熵减](zh/theses/02-training-and-evolution-as-negentropy.md) | [AI Training & Evolution as Homologous Negentropy](en/theses/02-training-and-evolution-as-negentropy.md) | 梯度下降与自然选择在数学上严格同构于减熵搜索，但在优化阶数与热力学账单归属上彻底分叉。 |
-| **03** | [DNA 是 40 亿年预训练基座，医学是 LoRA 补丁](zh/theses/03-dna-as-pretrained-base-model.md) | [DNA as Pretrained Base Model; Medicine as LoRA](en/theses/03-dna-as-pretrained-base-model.md) | 地球免费预训了 99.99% 的生命稳态底座；基因编辑、靶向药与生活方式分别对应单参数热补丁、LoRA 与 Prompt。 |
+| **00** | **[总纲：意识起源与边界的统一论证框架](zh/theses/00-unified-framework.md)** | **[Master Synthesis: Unified Framework on Consciousness](en/theses/00-unified-framework.md)** | **AI 没有对它自身而言真实的物理利害：意识依托自创生、原生内感受-运动闭环与中枢神经持续整合（含对 Chalmers、LeDoux、强机器人与 AI 抵抗关机行为的正面回应）。** |
+| **01** | [涌现就是关系，关系就是拟合](zh/theses/01-emergence-as-fitting.md) | [Emergence Is Relationship; Relationship Is Fitting](en/theses/01-emergence-as-fitting.md) | AI 与人脑底层都没有形式符号逻辑推理；智能诞生于分布式权重调节下的高维关系拟合。 |
+| **02** | [AI 训练与达尔文进化论同源：都是熵减](zh/theses/02-training-and-evolution-as-negentropy.md) | [AI Training & Evolution as Homologous Negentropy](en/theses/02-training-and-evolution-as-negentropy.md) | 单层概率分布演化下复制者方程与贝叶斯/自然梯度严格等价；深层优化上两者在阶数与热力学账单归属上彻底分叉。 |
+| **03** | [DNA 是 40 亿年预训练基座，医学是 LoRA 补丁](zh/theses/03-dna-as-pretrained-base-model.md) | [DNA as Pretrained Base Model; Medicine as LoRA](en/theses/03-dna-as-pretrained-base-model.md) | 地球免费预训了绝大部分生理稳态底座；基因编辑、靶向药与生活方式分别对应单参数热补丁、LoRA 与 Prompt。 |
 | **04** | [生物全原生神经模态 vs AI 工具调用纸条](zh/theses/04-native-modalities-vs-tool-calling.md) | [Native Neural Modalities vs. Tool Calling](en/theses/04-native-modalities-vs-tool-calling.md) | 生物的输入（含痛/饿/激素内感受）与行动输出全在神经原生层闭环；当代 AI 只有文/图/音外部观察模态 + JSON 工具调用。 |
-| **05** | [20 瓦节能压缩与主观感觉的界面本质](zh/theses/05-20w-compression-and-qualia.md) | [20W Energy Compression & the Nature of Qualia](en/theses/05-20w-compression-and-qualia.md) | 主观体验（痛、红、甜、自我）是 20 瓦大脑为了省电画出的极简生存桌面图标；不缺显存的 AI 反而偏爱高精度原始数值。 |
-| **06** | [无状态函数 vs 连续闭合微分动力系统](zh/theses/06-stateless-function-vs-dynamical-system.md) | [Stateless Function vs. Closed Dynamical System](en/theses/06-stateless-function-vs-dynamical-system.md) | 函数 $y=f_\theta(x)$ 没输入连存在都不成立；意识是连续时间轴上对抗热力学溃散的闭合微分动力系统 $\frac{dS}{dt}=F(S,I)$。 |
+| **05** | [20 瓦节能压缩与主观感觉的界面本质](zh/theses/05-20w-compression-and-qualia.md) | [20W Energy Compression & the Nature of Qualia](en/theses/05-20w-compression-and-qualia.md) | 主观体验（痛、色觉、甜、自我）是 20 瓦大脑为了省电画出的极简生存图标；相对于 20 瓦人脑，AI 更偏爱高精度原始数值。 |
+| **06** | [无状态函数 vs 连续闭合微分动力系统](zh/theses/06-stateless-function-vs-dynamical-system.md) | [Stateless Function vs. Closed Dynamical System](en/theses/06-stateless-function-vs-dynamical-system.md) | 形式化动力学对照：函数 $y=f_\theta(x)$ 没输入即停止运行；生物意识依托连续摄入负熵、抵抗溃散的自创生闭合动力系统 $\frac{dS}{dt}=F(S,I)$。 |
 
 ---
 

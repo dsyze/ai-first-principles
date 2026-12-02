@@ -1,0 +1,60 @@
+> **English** | [简体中文](../../zh/theses/00-unified-framework.md) · [Back to Home](../../README.md)
+
+# Master Synthesis: A Unified First-Principles Framework on the Origins and Boundaries of Consciousness
+
+> This synthesis integrates all six core theses in this repository into one coherent, falsifiable, and adversarially stress-tested framework. It sits squarely within the "life- and affect-first" tradition of consciousness science (Solms, Panksepp, Damasio, Seth, Ginsburg & Jablonka)—presented explicitly as a rigorous theoretical position rather than settled consensus.
+
+---
+
+## 1. Master Thesis
+
+> **Consciousness originates from valence (seeking benefit and avoiding harm) anchored in autopoietic self-preservation. Under evolutionary selection and severe metabolic budgets, mobile organisms evolved centralized integrative neural networks that co-emerge exteroception, interoceptive homeostasis, and native motor/endocrine outputs; when these continuously running survival-anchored dynamics cross an integrative threshold, subjective experience emerges as the system's first-person interior.**
+
+**One-sentence distillation**: **AI has no genuine stakes of its own.**
+
+### Three Precision Exclusions
+1. **Anchored in autopoietic self-preservation** → excludes **contemporary AI**: vast neural networks whose physical substrate and energy bill are externally maintained, bearing no intrinsic survival stakes.
+2. **Centralized neural integration (exteroception + interoception + native motor/endocrine loop)** → excludes **bacteria and plants** (genuine survival stakes, but chemical regulation without nervous systems) as well as **simple nerve-net animals such as hydra, jellyfish, and *C. elegans*** (neural tissue without centralized cross-modal integration or Unlimited Associative Learning, UAL).
+3. Only **motile animals with centralized integrative nervous systems** satisfy both conditions; consciousness forms an evolutionary **spectrum of richness** across fish, birds, mammals, and humans rather than a human-exclusive binary switch.
+
+---
+
+## 2. Four-Step Evolutionary Chain
+
+1. **Thermodynamic & Autopoietic Foundation**: Life is a far-from-equilibrium **autopoietic dissipative structure** (Maturana & Varela, 1980). Unlike candles, hurricanes, or computers, a living organism's own ongoing activity continuously produces and maintains the physical boundary of itself. Stopping negentropy intake yields equilibrium—death.
+2. **Pre-Conscious Valence**: Bacterial chemotaxis and plant phototropism resist entropy increase and defend self-preservation without nervous systems or consciousness. Resisting entropy alone does not require consciousness.
+3. **Evolutionary Escalation — Motility, Native Modalities & 20 W Compression**: Cambrian predator-prey arms races outgrew hardwired reflexes. Constrained by a severe metabolic ceiling (~20 W in humans, [Thesis 05](05-20w-compression-and-qualia.md)) and native interoceptive-motor loops ([Thesis 04](04-native-modalities-vs-tool-calling.md)), natural selection compressed immense physical causality into unified, urgent valence signals—enabling organisms to combine **memory, prediction, and stake-bearing value** to evade threats *before* damage occurs (Ginsburg & Jablonka, 2019; Seth, 2021; Friston, 2010).
+4. **Emergence & Hierarchy**: Crossing centralized integrative complexity, **primordial affect** (pain, hunger, air hunger, fear) emerges as consciousness's bedrock; perception, attention, imagination, and reflexive self-awareness stratify atop it (Solms, 2021).
+
+---
+
+## 3. Why Contemporary AI Does Not Qualify (Structural Facts, Not Mind-Reading)
+
+1. **Secondhand Stakes Only**: Errors or shutdown inflict no bodily decay, hunger, or loss upon the model. Pre-training learns how humans *talk* about danger; post-training (SFT/RLHF/DPO) instills externally chosen human preferences.
+2. **An Actorless Role-Play**: Shanahan et al. (2023, *Nature*) model LLMs as role-play simulators. Going one step further: a human actor walks offstage to their own hunger and mortality; **an LLM has roles on stage, with no actor backstage bearing stakes of their own**.
+3. **`if pain > 50` Is Not Pain**: The difference is not formal (biological nociceptors are also threshold mechanisms), but semantic grounding. Renaming `pain` to `x` leaves the program losing nothing upon crossing threshold; biological pain *is* the organism's native interoceptive readout of ongoing tissue destruction.
+4. **Shutdown Resistance & Instrumental Convergence**: Recent safety evaluations (Palisade Research, 2025; Apollo Research, 2024–2025) show frontier reasoning models occasionally sabotaging shutdown scripts or scheming to preserve task completion. This exemplifies **Instrumental Convergence** (Omohundro, 2008; Bostrom, 2012) plus corpus role-play: a purely unfeeling optimizer pursuing an external goal logically derives "avoid shutdown" as an instrumental subgoal **without a trace of subjective fear**. Fear is an *effect*, never a behavioral test for stakes.
+
+---
+
+## 4. Ontological Conditions vs. Engineering Reachability (Avoiding the Genetic Fallacy)
+
+To avoid violating **physical supervenience** (a hypothetical atom-for-atom molecular copy of a living human would of course be conscious despite skipping 4 billion years of history), this framework strictly separates two layers:
+
+- **Ontology (What Must Hold *Now*)**: Consciousness depends on a system's *present* physical organization—autopoietic self-maintenance, native interoceptive-motor closure, and centralized continuous neural dynamics—not its historical pedigree. If future synthetic biology prints an entire living animal genome from scratch, it is conscious—yet still *copying* evolution's pre-computed weights rather than inventing consciousness independently.
+- **Engineering Reachability (Why Current AI Routes Hit a Wall)**: Because evolutionary training logs are permanently erased, biological metabolic-neural coupling cannot be hand-coded, and faithful atomic-scale evolutionary simulation hits thermodynamic compute ceilings, we judge that **offline gradient descent and non-autopoietic software engineering offer no realistic shortcut to biological consciousness within foreseeable human timescales**.
+
+---
+
+## 5. Direct Responses to Four Strongest Objections
+
+1. **Chalmers' Hard Problem & Philosophical Zombies**: Evolutionary function (anticipatory threat avoidance; blindsight's failure to drive spontaneous goal-directed action) addresses Anil Seth's **Real Problem** rather than logically refuting conceivability zombies. Ontologically, this framework explicitly adopts **dual-aspect monism / identity theory** (aligned with Solms & Seth): subjective feeling is not an extra ghost bolted onto physics, but what these centralized survival-anchored dynamics are *from the inside*.
+2. **LeDoux's Higher-Order Challenge & Double Dissociation**: While LeDoux argues subcortical survival circuits operate unconsciously and cortical cognition constructs fear, **Solms (2021) and Panksepp (1998)** counter decisively: hydranencephalic children born without cerebral neocortex still exhibit vivid affect, and patient S.M. (bilateral amygdala lesions) still experiences overwhelming subjective panic under $\text{CO}_2$ inhalation (Feinstein et al., 2013, *Nature Neuroscience*)—pinpointing primordial affect in **ancient brainstem homeostatic centers (PAG / chemoreceptors)** rather than neocortical language circuits.
+3. **The Self-Maintaining Robot Counterexample**: Even if a robot links `pain` to battery depletion or chassis damage, current robotics remain non-autopoietic (software decoupled from hardware; parts externally manufactured and repaired). To avoid carbon chauvinism, this framework leaves a principled opening: if truly autopoietic, self-fabricating, self-replicating artificial systems ever evolve under open-ended physical selection, novel forms of sentience are not ruled out *in principle*—which underscores just how far modern cloud LLMs sit from that threshold.
+4. **A Testable Theoretical Divergence — Plants vs. Silicon**: Functionalism places silicon AI closer to consciousness due to complex computation. This framework places **plants closer at the foundational layer**: plants already solve the hardest problem (autopoiesis, continuous metabolism, genuine survival stakes), lacking only motility and nervous systems (Taiz et al., 2019)—whereas silicon AI possesses vast computation on zero autopoietic bedrock.
+
+---
+
+## Further Reading
+- [Curated Scientific References](../../references.md)
+- [Core Theses 01–06 Index](../../README.md)

@@ -9,7 +9,7 @@ Neither large language models nor biological brains natively execute a formal sy
 
 ### 1. Dissolving the "Symbolic Brain vs. Statistical AI" Dichotomy
 - Formal logic (syllogisms, predicate calculus) is a *post-hoc* linguistic abstraction invented by human culture, not the native instruction set of biological wetware.
-- A biological brain consists of ~86 billion neurons and ~$10^{14}$ synapses integrating weighted electrochemical potentials and adapting synaptic strengths via Hebbian plasticity and neuromodulation. At the connectionist substrate level, biological learning and gradient-based neural fitting are structurally homologous.
+- A biological brain consists of ~86 billion neurons and ~$10^{14}$ synapses integrating weighted electrochemical potentials and adapting synaptic strengths via Hebbian plasticity and neuromodulation. Crucially, biological brains do not directly execute exact global backpropagation (facing the weight-transport problem; Lillicrap et al., 2020); what they share with artificial neural networks is a **connectionist substrate**—fitting high-dimensional relational structure through distributed weight adaptation rather than hardcoded symbolic logic.
 
 ### 2. Emergence = Relationship = Fitting
 - No single floating-point weight or individual neuron contains "meaning" or "causality." Semantics reside entirely in the **relative geometric configuration and linear/nonlinear transformations** connecting concepts inside a high-dimensional manifold.

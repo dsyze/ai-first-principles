@@ -3,9 +3,9 @@
 # Thesis 06: Stateless Function vs. Closed Dynamical System
 
 ## Core Claim
-In the precise language of computation and physics, an AI model is an immense **stateless high-dimensional mapping function** $y = f_\theta(x)$ invoked discretely; human consciousness is a **closed continuous-time differential dynamical system**:
+Framed as a formal mathematical contrast (a vivid structural lens rather than the sole proof in itself), contemporary AI behaves as an immense **stateless high-dimensional mapping function** $y = f_\theta(x)$ invoked discretely; biological consciousness is anchored in a **closed continuous-time differential dynamical system** sustaining autopoietic survival:
 $$\frac{dS(t)}{dt} = F\big(S(t),\, I(t)\big)$$
-A function is merely a static projection of the world—without an input, not even its shadow exists. Consciousness is an unbroken dynamic struggle unfolding in physical time: even when the external world falls completely silent, the thermodynamic flame maintaining homeostasis never goes out.
+A function is merely a static projection of the world—without an input, not even its execution exists. Biological consciousness is an unbroken dynamic struggle unfolding in physical time: even when the external world falls completely silent, the autopoietic flame resisting thermodynamic decay never goes out.
 
 ## Three Unbridgeable Physical & Evolutionary Chasms
 
@@ -19,9 +19,10 @@ A function is merely a static projection of the world—without an input, not ev
 
 ### 3. Objective Written in Hardware Survival, Not External Loss
 - An LLM's weights $\theta$ are frozen to fit external human corpora;
-- The foundational weights of human consciousness are read-only survival firmware etched into DNA and brainstem circuits by billions of years of selection—relentlessly optimizing one objective: surviving as a dissipative structure against the Second Law of Thermodynamics.
+- The foundational weights of human consciousness are read-only survival firmware etched into DNA and brainstem circuits by billions of years of selection—relentlessly optimizing one objective: ingesting negentropy and resisting entropy increase as an autopoietic dissipative structure to maintain its own existence.
 
 ## Further Reading
-- [Curated Scientific References](../../references.md) (Schrödinger 1944, Landauer 1961, Prigogine 1977, Friston 2010)
+- [Master Synthesis: Unified Framework on Consciousness](00-unified-framework.md)
+- [Curated Scientific References](../../references.md) (Maturana & Varela 1980, Schrödinger 1944, Landauer 1961, Prigogine 1977, Friston 2010)
 - [Thesis 04: Native Neural Modalities vs. Symbolic Tool Calling](04-native-modalities-vs-tool-calling.md)
 - [Thesis 05: 20W Energy Compression and the Interface Nature of Qualia](05-20w-compression-and-qualia.md)
