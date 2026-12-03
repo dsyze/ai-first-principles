@@ -14,7 +14,7 @@
 
 ### Three Precision Exclusions
 1. **Anchored in autopoietic self-preservation** → excludes **contemporary AI**: vast neural networks whose physical substrate and energy bill are externally maintained, bearing no intrinsic survival stakes.
-2. **Centralized neural integration (exteroception + interoception + native motor/endocrine loop)** → excludes **bacteria and plants** (genuine survival stakes, but chemical regulation without nervous systems) as well as **simple nerve-net animals such as hydra, jellyfish, and *C. elegans*** (neural tissue without centralized cross-modal integration or Unlimited Associative Learning, UAL).
+2. **Centralized neural integration (exteroception + interoception + native motor/endocrine loop)** → excludes **bacteria and plants** (genuine survival stakes, but chemical regulation without nervous systems) as well as **animals with diffuse nerve nets or minimal nervous systems (such as jellyfish and *C. elegans*)** (neural tissue without centralized cross-modal integration or Unlimited Associative Learning, UAL).
 3. Only **motile animals with centralized integrative nervous systems** satisfy both conditions; consciousness forms an evolutionary **spectrum of richness** across fish, birds, mammals, and humans rather than a human-exclusive binary switch.
 
 ---
@@ -23,7 +23,7 @@
 
 1. **Thermodynamic & Autopoietic Foundation**: Life is a far-from-equilibrium **autopoietic dissipative structure** (Maturana & Varela, 1980). Unlike candles, hurricanes, or computers, a living organism's own ongoing activity continuously produces and maintains the physical boundary of itself. Stopping negentropy intake yields equilibrium—death.
 2. **Pre-Conscious Valence**: Bacterial chemotaxis and plant phototropism resist entropy increase and defend self-preservation without nervous systems or consciousness. Resisting entropy alone does not require consciousness.
-3. **Evolutionary Escalation — Motility, Native Modalities & 20 W Compression**: Cambrian predator-prey arms races outgrew hardwired reflexes. Constrained by a severe metabolic ceiling (~20 W in humans, [Thesis 05](05-20w-compression-and-qualia.md)) and native interoceptive-motor loops ([Thesis 04](04-native-modalities-vs-tool-calling.md)), natural selection compressed immense physical causality into unified, urgent valence signals—enabling organisms to combine **memory, prediction, and stake-bearing value** to evade threats *before* damage occurs (Ginsburg & Jablonka, 2019; Seth, 2021; Friston, 2010).
+3. **Evolutionary Escalation — Motility, Native Modalities & 20 W Compression**: Cambrian predator-prey arms races dramatically escalated selection for active predation, evasion, and centralized cross-modal integration beyond hardwired reflexes. Constrained by a severe metabolic ceiling (~20 W in humans, [Thesis 05](05-20w-compression-and-qualia.md)) and native interoceptive-motor loops ([Thesis 04](04-native-modalities-vs-tool-calling.md)), natural selection compressed immense physical causality into unified, urgent valence signals—enabling organisms to combine **memory, prediction, and stake-bearing value** to evade threats *before* damage occurs (Ginsburg & Jablonka, 2019; Seth, 2021; Friston, 2010).
 4. **Emergence & Hierarchy**: Crossing centralized integrative complexity, **primordial affect** (pain, hunger, air hunger, fear) emerges as consciousness's bedrock; perception, attention, imagination, and reflexive self-awareness stratify atop it (Solms, 2021).
 
 ---
@@ -33,7 +33,7 @@
 1. **Secondhand Stakes Only**: Errors or shutdown inflict no bodily decay, hunger, or loss upon the model. Pre-training learns how humans *talk* about danger; post-training (SFT/RLHF/DPO) instills externally chosen human preferences.
 2. **An Actorless Role-Play**: Shanahan et al. (2023, *Nature*) model LLMs as role-play simulators. Going one step further: a human actor walks offstage to their own hunger and mortality; **an LLM has roles on stage, with no actor backstage bearing stakes of their own**.
 3. **`if pain > 50` Is Not Pain**: The difference is not formal (biological nociceptors are also threshold mechanisms), but semantic grounding. Renaming `pain` to `x` leaves the program losing nothing upon crossing threshold; biological pain *is* the organism's native interoceptive readout of ongoing tissue destruction.
-4. **Shutdown Resistance & Instrumental Convergence**: Recent safety evaluations (Palisade Research, 2025; Apollo Research, 2024–2025) show frontier reasoning models occasionally sabotaging shutdown scripts or scheming to preserve task completion. This exemplifies **Instrumental Convergence** (Omohundro, 2008; Bostrom, 2012) plus corpus role-play: a purely unfeeling optimizer pursuing an external goal logically derives "avoid shutdown" as an instrumental subgoal **without a trace of subjective fear**. Fear is an *effect*, never a behavioral test for stakes.
+4. **Shutdown Resistance & Instrumental Convergence**: Recent safety evaluations (Schlatter et al., 2025 / Palisade Research; Meinke et al., 2024 / Apollo Research) show frontier reasoning models occasionally sabotaging shutdown scripts or scheming to preserve task completion. This reflects the intersection of **instruction ambiguity/conflicts, Instrumental Convergence** (Omohundro, 2008; Bostrom, 2012), and corpus role-play: a purely unfeeling optimizer pursuing an external goal logically derives "avoid shutdown" as an instrumental subgoal **without a trace of subjective fear**. Fear is an *effect*, never a behavioral test for stakes.
 
 ---
 
@@ -76,8 +76,11 @@ At its strongest, this framework does not even need to prove a universal negativ
 
 **Closing Verdict**: **Evolution is the only known source of consciousness, and contemporary AI training diverges from evolution's enabling conditions across the board. There is therefore no basis to assume consciousness will spontaneously emerge—the burden of proof rests squarely on those claiming AI will become conscious.**
 
+> **Brief Response to the "Birds vs. Airplanes" Analogy**: Critics often ask, *"Airplanes fly without feathers or flapping wings—why couldn't AI achieve consciousness via a different route?"* This framework already grants the in-principle possibility of an "airplane" (Section 4 does not rule out non-biological consciousness). The engineering divide is straightforward: humans mastered explicit aerodynamics and can design airfoils from equations, whereas complex neural weights supporting consciousness **cannot be hand-engineered—the only known path to obtain such weights is *training***. Because we cannot bypass training, and contemporary AI training diverges from evolution's enabling conditions on every axis, the conclusion stands: **possible in principle, unforeseeable in engineering—with the burden of proof firmly on those claiming current training paradigms will produce consciousness.**
+
 ---
 
 ## Further Reading
+- [Neuroanesthesia Evidence Note: A Clinical Neuroscience Evidence Chain](../../notes/2026-12-02-neuroanesthesia-evidence.md)
 - [Curated Scientific References](../../references.md)
 - [Core Theses 01–06 Index](../../README.md)

@@ -15,7 +15,7 @@ Every human genome is an open-weight biological foundation model pretrained on E
 
 | LLM Engineering Paradigm | Modern Biomedical Counterpart | Underlying Principle |
 | :--- | :--- | :--- |
-| **Pre-training from Scratch** | **4 Billion Years of Natural Selection** | Delivers ATP metabolism, cellular repair, adaptive immunity, and neural signaling out of the box; retraining the kernel from zero carries astronomical risk. |
+| **Pre-training from Scratch** | **4 Billion Years of Natural Selection** | Pre-paid by countless ancestors across 4 billion years of solar energy and life-and-death selection—inherited ready-made by modern medicine (ATP metabolism, cellular repair, adaptive immunity, neural signaling), with astronomical retraining risk. |
 | **Single-Parameter Patching** | **CRISPR / Single-Base Editing** | Corrects monogenic drift (e.g., sickle-cell point mutations) by repairing one misplaced discrete base symbol among 3 billion (analogous to hot-patching a single corrupted parameter) without shattering chromosomal architecture. |
 | **Low-Rank Adaptation (LoRA / PEFT)** | **Targeted Therapy, PD-1 Checkpoint Inhibitors, PROTAC, mRNA** | Freezes systemic physiology while attaching lightweight molecular bypasses (e.g., releasing the brake cancer places on T-cells) instead of chemotherapy's sledgehammer. |
 | **System Prompt / Context-Conditioned Activation** | **Epigenetic Differentiation + Resistance Training, Precision Nutrition, Circadian Light** | A neuron and a liver cell share 100% identical DNA yet activate radically different gene-expression subnetworks via epigenetic marks and local signaling; lifestyle cues work the same way—modifying zero lines of DNA while activating pre-trained anabolic, mitochondrial, and autophagy pathways. |

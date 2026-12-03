@@ -29,7 +29,7 @@ Any agent choosing actions under finite time requires dimensionality reduction, 
 
 ### 4. The Opposite Silicon Resource Regime
 - **Reference Frame**: Relative to the entire internet corpus, LLM weights remain lossy compression; however, **relative to a 20 W skull-bound brain's tight synaptic and working-memory bandwidth**, cloud AI clusters combine megawatt power budgets, terabytes of HBM, lossless million-token context caches, and frictionless access to exact external symbolic/numerical solvers.
-- Lacking both a 20 W metabolic death-lock and an autopoietic survival closed loop, contemporary silicon AI faces neither the energetic pressure to collapse perception into narrow biological icons nor the organismal grounding that turns compressed valence into felt pain.
+- Lacking both a 20 W metabolic death-lock and an autopoietic survival closed loop—and even when quantized into a small edge model running on a 5 W smartphone chip, that model remains a frozen artifact distilled from megawatt cloud training whose 5 W power draw does not sustain the chip's physical survival—contemporary silicon AI faces neither the energetic pressure to collapse perception into narrow biological icons nor the organismal grounding that turns compressed valence into felt pain.
 
 ## Further Reading
 - [Curated Scientific References](../../references.md) (Barlow 1961, Attwell & Laughlin 2001, Hoffman et al. 2015, Graziano 2013)
