@@ -55,6 +55,10 @@ flowchart TD
 
 ---
 
+## 实证笔记（`notes/`）
+
+- [神经麻醉学实证笔记：总纲的临床神经科学证据链](notes/2026-12-02-neuroanesthesia-evidence.zh-CN.md)（[English](notes/2026-12-02-neuroanesthesia-evidence.md)）— 丙泊酚长程整合断裂、伤害性感受与疼痛分离、氯胺酮分离麻醉与神经惯性方法论边界。
+
 ## 参考文献与交流
 
 - 全系列引用的信息论、深度学习、演化动力学、神经科学与热力学原始论文见 [references.md](references.md)。

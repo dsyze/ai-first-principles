@@ -42,6 +42,14 @@ All first-principles arguments in this repository are grounded in peer-reviewed 
 - **Feinstein, J. S., et al. (2013).** *Fear and panic in humans with bilateral amygdala damage.* Nature Neuroscience, 16, 270–272.
 - **Weiskrantz, L. (1986).** *Blindsight: A Case Study and Implications.* Oxford University Press.
 - **Casali, A. G., Gosseries, O., Rosanova, M., et al. (2013).** *A theoretically based index of consciousness independent of sensory processing and behavior (PCI).* Science Translational Medicine, 5(198), 198ra105.
+- **Alkire, M. T., Haier, R. J., Barker, S. J., et al. (1995).** *Cerebral metabolism during propofol anesthesia in humans studied with positron emission tomography.* Anesthesiology, 82(2), 393–403.
+- **Lewis, L. D., Weiner, V. S., Mukamel, E. A., et al. (2012).** *Rapid fragmentation of neuronal networks at the onset of propofol-induced unconsciousness.* PNAS, 109(49), E3377–E3386.
+- **Sarasso, S., Boly, M., Napolitani, M., et al. (2015).** *Consciousness and complexity during unresponsiveness induced by propofol, xenon, and ketamine.* Current Biology, 25(23), 3099–3105.
+- **Mashour, G. A., & Hudetz, A. G. (2018).** *Neural correlates of unconsciousness in large-scale brain networks.* Trends in Neurosciences, 41(3), 150–160.
+- **Lamme, V. A. F. (2006).** *Towards a true neural stance on consciousness.* Trends in Cognitive Sciences, 10(11), 494–501. (Recurrent processing theory)
+- **Friedman, E. B., Sun, Y., Moore, J. T., et al. (2010).** *A conserved behavioral state barrier impedes transitions between anesthetic-induced unconsciousness and wakefulness: Evidence for neural inertia.* PLoS ONE, 5(7), e11903.
+- **Kuizenga, M. H., Colin, P. J., Reyntjens, K. M. E. M., et al. (2018).** *Test of neural inertia in humans during general anaesthesia.* British Journal of Anaesthesia, 120(3), 525–536.
+- **Yokawa, K., Kagenishi, T., Pavlovič, A., et al. (2018).** *Anaesthetics stop diverse plant organ movements, affect endocytic vesicle recycling and ROS homeostasis, and block action potentials in Venus flytraps.* Annals of Botany, 122(5), 747–756.
 - **Taiz, L., et al. (2019).** *Plants Neither Possess nor Require Consciousness.* Trends in Plant Science, 24(8), 677–687.
 
 ## 4. Key Critiques & Counter-Traditions
