@@ -28,6 +28,11 @@ We acknowledge explicitly: **all three mathematically instantiate persistent int
 - For a `while(true)` agent, Mamba state, or TTT process, $S(t)$ is an **abstract memory buffer decoupled from hardware integrity**: an engineer can hit `Ctrl+C`, serialize the entire tensor state to disk for ten years while the silicon sits completely intact, and resume bit-for-bit at zero existential cost;
 - For a living organism, ongoing homeostatic dynamics $S(t)$ *are* the physical process keeping its structure from disintegrating: at ambient physiological temperatures, halting it for minutes triggers irreversible hypoxic necrosis; and even under extreme clinical **deep hypothermic circulatory arrest (DHCA, ~18 °C for 30–45 minutes)** or wood-frog freezing and tardigrade cryptobiosis, extreme cooling or desiccation merely slows chemical decay kinetics temporarily (never decoupling state from biology), while consciousness itself completely extinguishes during stasis. **Formal state iteration is never equivalent to autopoietic continuation staked on the organism's own survival.**
 
+### 5. Why Scaling Laws Cannot Cross the Boundary: Scaling Never Escapes Functionhood
+The popular intuition that "scaling parameters far enough will spontaneously awaken consciousness" rests on a **category error**:
+- Scaling up a fitted function $y = f_\theta(x)$ undeniably produces astonishing emergent abilities—from fluency to translation, coding, and competition mathematics. Yet every single one of those capabilities remains strictly **a functional capability inside the category of mapping input $x$ to output $y$**;
+- Just as a plant evolving for another hundred million years grows taller and more resilient *within* the sessile autotroph design space rather than turning into a predator, scaling a mapping function makes it an extraordinarily capable function—offering **zero reason to expect it to break out of the ontological category of a function** and sprout a continuously living, stake-bearing conscious subject.
+
 ## Further Reading
 - [Master Synthesis: Unified Framework on Consciousness](00-unified-framework.md)
 - [Curated Scientific References](../../references.md) (Maturana & Varela 1980, Schrödinger 1944, Landauer 1961, Prigogine 1977, Friston 2010)
