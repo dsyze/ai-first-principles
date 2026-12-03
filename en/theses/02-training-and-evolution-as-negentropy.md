@@ -12,11 +12,11 @@ Gradient-based AI training and Darwinian natural selection share an exact algebr
 - At step 0 (random initialization), an LLM's output approaches uniformity (maximal Shannon entropy, pure noise). Training minimizes cross-entropy loss:
   $$L = H(P_{\text{data}}, Q_\theta) = H(P_{\text{data}}) + D_{\text{KL}}(P_{\text{data}} \| Q_\theta)$$
   Each update compresses predictive uncertainty into structured weights.
-- Strictly obeying the Second Law of Thermodynamics and Landauer's Principle, local uncertainty reduction inside GPU memory is purchased by megawatts of electricity dissipated as high-entropy waste heat ($\Delta S_{\text{sys}} + \Delta S_{\text{env}} > 0$).
+- Strictly obeying the Second Law of Thermodynamics, there is no "free negentropy": from the theoretical physical lower bound on irreversible bit erasure (Landauer's Principle, $k_B T \ln 2$ per bit) to real-world CMOS data centers dissipating many orders of magnitude more energy in megawatts of waste heat, reducing uncertainty inside GPU memory always increases total thermodynamic entropy ($\Delta S_{\text{sys}} + \Delta S_{\text{env}} > 0$).
 
 ### 2. Darwinian Evolution: A Mathematically Corresponding Negentropy Sieve
 - Random genetic mutation (high-entropy exploration) → environmental survival & reproduction (physical selection) → differential replication (low-entropy encoding into DNA).
-- **Exact Mathematical Scope**: At the level of **single-layer probability distribution evolution**, discrete-time **Replicator Dynamics** are algebraically equivalent to **Bayesian posterior updating / Multiplicative Weights Update** (Harper, 2009; Shalizi, 2009), and **Fisher's Fundamental Theorem** corresponds to **natural gradient flow** under the Shahshahani metric. (Across deep multi-layer nonlinear optimization, however, the two diverge sharply—see below.)
+- **Exact Mathematical Scope**: At the level of **single-layer probability distribution evolution**, discrete-time **Replicator Dynamics** are algebraically equivalent to **Bayesian posterior updating / Multiplicative Weights Update** (Harper, 2009; Shalizi, 2009), and **Fisher's Fundamental Theorem** corresponds to **natural gradient flow** under the Shahshahani metric (Amari, 1998; Harper, 2009). (Across deep multi-layer nonlinear optimization, however, the two diverge sharply—see below.)
 - Earth's biosphere pays its thermodynamic bill by continuously ingesting low-entropy 6,000 K solar photons and dumping ~20× as many high-entropy infrared photons into 3 K deep space, resisting local decay while encoding environmental regularities into DNA.
 
 ### 3. Eight-Dimensional Divergence Beneath Shared Structure

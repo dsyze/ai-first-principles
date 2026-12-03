@@ -7,11 +7,11 @@ Framed as a formal mathematical contrast (a vivid structural lens rather than th
 $$\frac{dS(t)}{dt} = F\big(S(t),\, I(t)\big)$$
 A function is merely a static projection of the world—without an input, not even its execution exists. Biological consciousness is an unbroken dynamic struggle unfolding in physical time: even when the external world falls completely silent, the autopoietic flame resisting thermodynamic decay never goes out.
 
-## Three Unbridgeable Physical & Evolutionary Chasms
+## Three Structural Chasms Between Contemporary AI and Biological Consciousness
 
 ### 1. Continuous Evolution of Internal State $S(t)$ (The $I(t)=0$ Lights-Out Test)
-- **Ask any AI**: *"What were you thinking about while I wasn't sending you a prompt?"* Physically, the answer is nothing. The millisecond inference ends, forward activations vanish to zero ("chat memory" is merely re-concatenating past text into a longer static input $x$).
-- **A living brain and body** continuously sustain a vast physical state vector $S(t)$—blood glucose, hormone tides, neurotransmitter afterglow, membrane potentials, muscle tone. Even lying blindfolded in absolute silence ($I(t) \to 0$), $\frac{dS}{dt} = F(S(t), 0) \neq 0$: the state keeps self-iterating along physical time, providing the substrate for daydreaming, rumination, and dreams.
+- **Ask any standard chat LLM**: *"What were you thinking about while I wasn't sending you a prompt?"* Physically, the answer is nothing. The millisecond inference ends, forward activations vanish to zero ("chat memory" is merely re-concatenating past text into a longer static input $x$).
+- **A living brain and body** continuously sustain a vast physical state vector $S(t)$—blood glucose, hormone tides, neurotransmitter afterglow, membrane potentials, muscle tone. Even lying blindfolded in absolute silence ($I(t) \to 0$), $\frac{dS}{dt} = F(S(t), 0) \neq 0$: the state keeps self-iterating along physical time, providing the substrate for daydreaming, rumination, and dreams (directly echoed by ketamine dissociative anesthesia in our [Neuroanesthesia Evidence Note](../../notes/2026-12-02-neuroanesthesia-evidence.md), where external I/O disconnects while internal conscious dynamics keep running).
 
 ### 2. Closed-Loop Physical Irreversibility
 - A function maps external observations $x$ to outputs $y$ that never physically rewrite its own silicon hardware; an error yields harmless gibberish or hallucination at zero bodily cost.
@@ -20,6 +20,13 @@ A function is merely a static projection of the world—without an input, not ev
 ### 3. Objective Written in Hardware Survival, Not External Loss
 - An LLM's weights $\theta$ are frozen to fit external human corpora;
 - The foundational weights of human consciousness are read-only survival firmware etched into DNA and brainstem circuits by billions of years of selection—relentlessly optimizing one objective: ingesting negentropy and resisting entropy increase as an autopoietic dissipative structure to maintain its own existence.
+
+### 4. Addressing Modern Engineering Counterexamples: `while(true)` Agents, RNN/Mamba, and Online Learning (TTT)
+AI engineers rightly raise three counterexamples: (1) a **24/7 heartbeat `while(true)` agent** feeding timestamps and inner monologue back into itself every 100 ms; (2) **RNNs, State Space Models (Mamba), and Spiking Neural Networks (SNNs)** whose equations natively evolve $h_{t+1} = F(h_t, I_t)$; and (3) **Test-Time Training (TTT)** updating weights online during inference.
+
+We acknowledge explicitly: **all three mathematically instantiate persistent internal state $S(t)$**—just as a running thermostat or weather simulation also satisfies $\frac{dS}{dt} = F(S, I)$. Yet the decisive boundary is never equation syntax; it is **whether $S(t)$ is bound to irreversible autopoietic survival**:
+- An engineer can hit `Ctrl+C` on a `while(true)` agent, Mamba state, or TTT process, serialize its entire memory tensor to disk for ten years, and resume bit-for-bit at zero existential cost to the system;
+- Halting a living organism's internal homeostatic dynamics $S(t)$ for four minutes is not "process suspension"—it triggers irreversible hypoxic necrosis and physical dissolution. **Formal state iteration is never equivalent to autopoietic continuation staked on the organism's own survival.**
 
 ## Further Reading
 - [Master Synthesis: Unified Framework on Consciousness](00-unified-framework.md)

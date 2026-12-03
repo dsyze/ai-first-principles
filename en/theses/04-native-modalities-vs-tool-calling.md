@@ -15,10 +15,14 @@ Biological consciousness receives inputs and executes actions **entirely through
 ### 2. The Hidden Input Chasm: External Observation vs. Interoception
 - Current multimodal AI only observes external reflections: text, pixels, and waveforms.
 - Beyond full exteroception (vision, hearing, touch, smell, taste, vestibular balance, proprioception), biological neural networks are hardwired to a modality stack entirely absent in silicon AI: **Interoception**—blood glucose, oxygen/$\text{CO}_2$ levels, nociceptive pain fibers, blood pressure, inflammatory cytokines, and adrenaline/cortisol/dopamine transients (Craig, 2009).
-- To a living brain, hunger and pain are never JSON payloads `{"pain": 0.9}` delivered by an external plugin; they are **native electrochemical input tensors** co-emerging directly alongside vision, sound, and motor commands inside the same synaptic fabric.
+- To a living brain, hunger and pain are never JSON payloads `{"pain": 0.9}` delivered by an external plugin; they are **native electrochemical input tensors** surging directly through **brainstem homeostatic nuclei, hypothalamus, insula, and globally integrated neural networks**, co-emerging alongside vision, sound, and motor commands inside the same synaptic fabric.
 
-### 3. Consequence for Machine Consciousness
-Even if future VLA robots achieve native external vision, touch, and motor control, without native **interoceptive homeostasis modalities** anchored in irreversible bodily survival, the network remains a high-bandwidth sensorimotor lens on the external world rather than biological consciousness.
+### 3. Addressing the Embodied-Sensor Counterexample: Are Native Battery/Thermal Tokens Interoception?
+Embodied-AI engineers rightly ask: *"What if we bypass JSON and feed a VLA robot's battery voltage, motor temperatures, and chassis strain directly as native input tokens into the backbone transformer—wouldn't that count as silicon interoception?"*
+
+While this moves architecturally closer to interoception-like telemetry, two fundamental chasms remain:
+1. **External Telemetry vs. Physical Co-Substantiality**: In living organisms, hypoglycemia, hypoxia, and acidosis directly alter neuronal membrane potentials and metabolic supply—**the signal is physically inseparable from the substrate's own deterioration**. If a robot's battery sensor is unplugged or hardcoded in software to `100%`, its silicon compute keeps executing identically at full precision until abrupt power loss.
+2. **Reversible Suspension vs. Irreversible Autopoiesis**: Depleting a battery causes no necrotic decay; plugging the robot back in restores it intact, and broken actuators are still manufactured and replaced by external factories rather than metabolically regenerated. Without homeostatic loops grounded in autopoietic survival, even a fully native VLA robot remains a high-bandwidth sensorimotor lens on the physical world rather than biological consciousness.
 
 ## Further Reading
 - [Curated Scientific References](../../references.md) (Craig 2009, Damasio 1999)

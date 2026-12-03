@@ -11,8 +11,10 @@ All first-principles arguments in this repository are grounded in peer-reviewed 
 - **Butlin, P., Long, R., et al. (2023).** *Consciousness in Artificial Intelligence: Insights from the Science of Consciousness.* arXiv:2308.08708.
 - **Omohundro, S. M. (2008).** *The Basic AI Drives.* AGI 2008. (Instrumental convergence)
 - **Bostrom, N. (2012).** *The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents.* Minds and Machines, 22, 71–85.
-- **Apollo Research (2024–2025).** *Frontier Models are Capable of In-context Scheming.* Technical Report.
-- **Palisade Research (2025).** *Shutdown Resistance in Frontier Reasoning Models.* Technical Evaluation Report.
+- **Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R., & Hobbhahn, M. (2024).** *Frontier Models are Capable of In-context Scheming.* Apollo Research. arXiv:2412.04984.
+- **Schlatter, J., Weinstein-Raun, B., & Ladish, J. (2025).** *Shutdown Resistance in Large Language Models.* Palisade Research.
+- **Zador, A. M. (2019).** *A critique of pure learning and what artificial neural networks can learn from animal brains.* Nature Communications, 10, 3770. (The genomic bottleneck)
+- **Marr, D. (1982).** *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information.* W. H. Freeman. (Levels of analysis)
 
 ## 2. Evolutionary Dynamics, Aging & Information Geometry
 - **Shannon, C. E. (1948).** *A Mathematical Theory of Communication.* Bell System Technical Journal, 27, 379–423.
@@ -22,10 +24,12 @@ All first-principles arguments in this repository are grounded in peer-reviewed 
 - **Hamilton, W. D. (1966).** *The moulding of senescence by natural selection.* Journal of Theoretical Biology, 12(1), 12–45.
 - **Harper, M. (2009).** *The Replicator Equation as an Inference Dynamic.* arXiv:0911.1763.
 - **Harper, M. (2009).** *Information Geometry and Evolutionary Game Theory.* arXiv:0911.1383.
+- **Amari, S. (1998).** *Natural gradient works efficiently in learning.* Neural Computation, 10(2), 251–276.
 - **Shalizi, C. R. (2009).** *Dynamics of Bayesian Updating with Dependent Data and Misspecified Models.* Electronic Journal of Statistics, 3, 1039–1074.
 
 ## 3. Affective & Evolutionary Neuroscience, Interoception & Metabolic Budgets
 - **Solms, M. (2021).** *The Hidden Spring: A Journey to the Source of Consciousness.* Profile Books / W. W. Norton.
+- **Merker, B. (2007).** *Consciousness without a cerebral cortex: A challenge for neuroscience and medicine.* Behavioral and Brain Sciences, 30(1), 63–81.
 - **Panksepp, J. (1998).** *Affective Neuroscience: The Foundations of Human and Animal Emotions.* Oxford University Press.
 - **Damasio, A. (1999).** *The Feeling of What Happens: Body and Emotion in the Making of Consciousness.* Harcourt.
 - **Damasio, A. (2018).** *The Strange Order of Things: Life, Feeling, and the Making of Cultures.* Pantheon.
@@ -57,7 +61,7 @@ All first-principles arguments in this repository are grounded in peer-reviewed 
 - **Nagel, T. (1974).** *What is it like to be a bat?* Philosophical Review, 83(4), 435–450.
 - **LeDoux, J. E., & Brown, R. (2017).** *A higher-order theory of emotional consciousness.* PNAS, 114(10), E2016–E2025.
 - **Blackmore, S. (2017).** *Untestable claims and the evolution of consciousness.* Trends in Ecology & Evolution, 32(8), 553–554.
-- **Amitani, Y. (2022).** Methodological critiques of adaptationist evolutionary models of primary consciousness.
+- **Amitani, Y. (2022).** *Do New Evolutionary Studies of Consciousness Face Similar Methodological Problems As Evolutionary Studies of Mind?* Annals of the Japan Association for Philosophy of Science, 31, 31–53.
 
 ## 5. Autopoiesis, Thermodynamics & Free Energy
 - **Schrödinger, E. (1944).** *What is Life? The Physical Aspect of the Living Cell.* Cambridge University Press.
